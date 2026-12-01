@@ -54,7 +54,12 @@ export const PROJECTS = [
     title: "Document Grounding - RAG Infrastructure",
     image: ProjectDocumentGrounding, 
     description:
-      "Contributed to the backend infrastructure of an enterprise RAG system powering AI-assisted consulting workflows. Developed a repository synchronisation workflow to detect file changes across external data sources and trigger document processing pipelines. Implemented semaphore-based concurrency to improve parallel processing, alongside failure handling and retry mechanisms. Reduced processing time by 50% in load testing involving approximately one million files, and achieved a further 20% reduction in staging, where processing across 2,200 tenants decreased from approximately 40 to 32 minutes.",
+      "Backend infrastructure for an enterprise RAG system powering AI-assisted consulting workflows.",
+    highlights: [
+      "Built a repository sync workflow that detects file changes across external sources and triggers document processing pipelines.",
+      "Added semaphore-based concurrency with failure handling and retries for reliable parallel processing.",
+      "Cut processing time by 50% in load tests (~1M files), and a further 20% in staging across 2,200 tenants (40 → 32 min).",
+    ],
     technologies: [
       "Java",
       "SAP CAP",
@@ -69,7 +74,12 @@ export const PROJECTS = [
     title: "Visual Inspection - Computer Vision Platform",
     image: ProjectVisualInspection, 
     description:
-      "Contributed to an enterprise computer vision platform designed to identify product defects and monitor equipment conditions through image-based inspection. Worked on backend microservice improvements, unit testing, CI/CD pipeline refactoring, and dependency security remediation. Took ownership of QA across two sprint cycles, developing automated end-to-end tests for previously manually tested API interactions and achieving 100% coverage of the identified API interactions. Also researched zero-shot object detection and automated annotation approaches using DINOv3, SAM2, and Florence-2.",
+      "Enterprise computer vision platform that detects product defects and monitors equipment condition through image-based inspection.",
+    highlights: [
+      "Improved backend microservices, refactored CI/CD pipelines and remediated dependency vulnerabilities.",
+      "Owned QA across two sprints, automating end-to-end tests for previously manual API flows to reach 100% coverage of identified interactions.",
+      "Researched zero-shot object detection and automated annotation using DINOv3, SAM2 and Florence-2.",
+    ],
     technologies: [
       "Java",
       "Python",
