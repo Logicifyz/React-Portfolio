@@ -1,12 +1,12 @@
 import ProjectRentral from "../assets/projects/ProjectRentral.jpg";
-import ProjectMS from "../assets/projects/ProjectMS.png";
-import ProjectDotnet from "../assets/projects/ProjectDotnet.png";
+import ProjectMS from "../assets/projects/ProjectMS.jpg";
+import ProjectDotnet from "../assets/projects/ProjectDotnet.jpg";
 import ProjectCSGO from "../assets/projects/ProjectCSGO.jpeg";
-import ProjectPortfolio from "../assets/projects/ProjectPortfolio.png";
+import ProjectPortfolio from "../assets/projects/ProjectPortfolio.jpg";
 import ProjectDocumentGrounding from "../assets/projects/ProjectDocumentGrounding.jpeg";
-import ProjectVisualInspection from "../assets/projects/ProjectVisualInspection.png";
+import ProjectVisualInspection from "../assets/projects/ProjectVisualInspection.jpg";
 
-export const HERO_CONTENT = `Aspiring AI Engineer with a foundation in software engineering and hands-on experience developing backend services, APIs, automated testing systems, and cloud-based applications. During my internship at SAP, I contributed to enterprise AI products involving computer vision and retrieval-augmented generation (RAG), working with technologies such as Java, SAP CAP, Python, and Kubernetes. I am interested in building intelligent systems while developing strong foundations in software engineering, system design, and emerging technologies.`;
+export const HERO_CONTENT = `Software engineer building backend systems for AI products. At SAP, I worked on enterprise computer vision and retrieval-augmented generation (RAG) platforms, building and testing services with Java, SAP CAP, Python and Kubernetes.`;
 
 export const ABOUT_TEXT = `I am a technology enthusiast with a strong interest in artificial intelligence and building practical software solutions. My experience spans backend development, API design, cloud infrastructure, automated testing, and full-stack application development. During my time at SAP, I worked on enterprise AI products, contributing to backend performance optimisation, API testing, and data processing workflows. I believe in building strong technical fundamentals, staying adaptable in a rapidly evolving industry, and continuously learning through hands-on problem solving.`;
 
@@ -53,6 +53,7 @@ export const PROJECTS = [
   {
     title: "Document Grounding - RAG Infrastructure",
     image: ProjectDocumentGrounding, 
+    builtAt: "SAP",
     description:
       "Backend infrastructure for an enterprise RAG system powering AI-assisted consulting workflows.",
     highlights: [
@@ -73,6 +74,7 @@ export const PROJECTS = [
   {
     title: "Visual Inspection - Computer Vision Platform",
     image: ProjectVisualInspection, 
+    builtAt: "SAP",
     description:
       "Enterprise computer vision platform that detects product defects and monitors equipment condition through image-based inspection.",
     highlights: [
@@ -94,6 +96,7 @@ export const PROJECTS = [
   {
     title: "ColdStorage:GO",
     image: ProjectCSGO,
+    code: "https://github.com/Logicifyz/Cold-Storage-GO",
     description:
       "Collaborated on a full-stack e-commerce platform for ordering ready-to-cook meal kits online. Contributed to the core order flow and implemented the customer rewards feature, supporting the overall shopping and checkout experience.",
     technologies: ["C#", "React", ".NET", "JavaScript", "MySQL"],
@@ -101,6 +104,7 @@ export const PROJECTS = [
   {
     title: "Rentral",
     image: ProjectRentral,
+    code: "https://github.com/Logicifyz/Rentral-Backend",
     description:
       "Developed a community-focused rental platform that encourages sustainability by allowing users to share and borrow items. Built application features with an emphasis on usability, backend functionality, and secure data management.",
     technologies: ["Python", "JavaScript", "Express.js", "TailwindCSS", "MySQL"],
@@ -108,6 +112,7 @@ export const PROJECTS = [
   {
     title: "Marks & Spencer Green",
     image: ProjectMS,
+    code: "https://github.com/Logicifyz/App-Development-Website",
     description:
       "Developed a sustainability-focused e-commerce platform using Flask and MySQL. Implemented core web application functionality and database-backed features to support the online shopping experience.",
     technologies: ["Flask", "Python", "HTML/CSS", "JavaScript", "MySQL"],
@@ -115,6 +120,7 @@ export const PROJECTS = [
   {
     title: "ASP.NET Authentication Project",
     image: ProjectDotnet,
+    code: "https://github.com/Logicifyz/AppSecurity",
     description:
       "Developed an authentication and authorisation system using ASP.NET as part of an application security module. Implemented login workflows, access control, and secure user management while exploring core web application security concepts.",
     technologies: ["C#", ".NET"],
@@ -122,12 +128,12 @@ export const PROJECTS = [
   {
     title: "First Portfolio Website",
     image: ProjectPortfolio,
+    code: "https://github.com/Logicifyz/Portfolio",
     description:
       "Built my first personal portfolio website to showcase my projects, technical skills, and development journey. Served as an introduction to front-end development and personal web design.",
     technologies: ["HTML", "CSS", "React", "JavaScript"],
   },
 ];
 export const CONTACT = {
-  phoneNo: "+65 86068229",
   email: "zhiyang111704@gmail.com",
 };

@@ -33,10 +33,10 @@ const TECHNOLOGIES = [
 
 const Technologies = () => {
   return (
-    <div className="border-b border-neutral-800 pb-24">
-      <motion.h1 variants={fadeUp} {...inView} className="my-20 text-center text-4xl">
+    <div className="border-b border-neutral-200 pb-24 dark:border-neutral-800">
+      <motion.h2 variants={fadeUp} {...inView} className="my-20 text-center text-4xl">
         Technologies
-      </motion.h1>
+      </motion.h2>
       <motion.div
         variants={stagger(0.06)}
         {...inView}
@@ -49,10 +49,10 @@ const Technologies = () => {
             whileHover={{ y: -6 }}
             title={name}
             style={{ "--brand": color }}
-            className="flex w-24 flex-col items-center gap-2 rounded-2xl border-4 border-neutral-800 p-3 transition-colors duration-300 hover:border-[var(--brand)] sm:w-28 sm:p-4"
+            className="flex w-24 flex-col items-center gap-2 rounded-2xl border-4 border-neutral-200 p-3 dark:border-neutral-800 transition-colors duration-300 hover:border-[var(--brand)] sm:w-28 sm:p-4"
           >
             <Icon className="text-4xl text-[var(--brand)] sm:text-5xl" aria-hidden="true" />
-            <span className="text-center text-xs text-neutral-400">{name}</span>
+            <span className="text-center text-xs text-neutral-500 dark:text-neutral-400">{name}</span>
           </motion.div>
         ))}
       </motion.div>
