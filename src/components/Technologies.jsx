@@ -1,85 +1,61 @@
-import { RiReactjsLine } from "react-icons/ri";
-import { TbBrandNextjs } from "react-icons/tb";
-import { SiTailwindcss } from "react-icons/si";
-import { FaNodeJs } from "react-icons/fa";
-import { AiOutlineDotNet } from "react-icons/ai";
+import {
+  SiPython,
+  SiJavascript,
+  SiOpenjdk,
+  SiNodedotjs,
+  SiDotnet,
+  SiSap,
+  SiMysql,
+  SiPostgresql,
+  SiDocker,
+  SiKubernetes,
+} from "react-icons/si";
+import { TbBrandCSharp } from "react-icons/tb";
+import { VscAzureDevops } from "react-icons/vsc";
 import { motion } from "framer-motion";
+import { fadeUp, inView, scaleIn, stagger } from "../constants/motion";
 
-const iconvariants = (duration) => ({
-  initial: { y: -10 },
-  animate: {
-    y: [10, -10],
-    transition: {
-      duration: duration,
-      ease: "linear",
-      repeat: Infinity,
-      repeatType: "reverse",
-    },
-  },
-});
+// Grouped loosely: languages → backend → data → devops
+const TECHNOLOGIES = [
+  { name: "Python", Icon: SiPython, color: "#3776AB" },
+  { name: "Java", Icon: SiOpenjdk, color: "#E76F00" },
+  { name: "JavaScript", Icon: SiJavascript, color: "#F7DF1E" },
+  { name: "C#", Icon: TbBrandCSharp, color: "#9B4F96" },
+  { name: "Node.js", Icon: SiNodedotjs, color: "#5FA04E" },
+  { name: ".NET", Icon: SiDotnet, color: "#7B5FE0" },
+  { name: "SAP CAP", Icon: SiSap, color: "#0FAAFF" },
+  { name: "MySQL", Icon: SiMysql, color: "#4479A1" },
+  { name: "PostgreSQL", Icon: SiPostgresql, color: "#4169E1" },
+  { name: "Docker", Icon: SiDocker, color: "#2496ED" },
+  { name: "Kubernetes", Icon: SiKubernetes, color: "#326CE5" },
+  { name: "Azure DevOps", Icon: VscAzureDevops, color: "#0078D7" },
+];
 
 const Technologies = () => {
   return (
     <div className="border-b border-neutral-800 pb-24">
-      <motion.h1 
-        whileInView={{ opacity: 1, y: 0 }}
-        initial={{ opacity: 0, y: -100 }}
-        transition={{ duration: 1.5 }}
-        className="my-20 text-center text-4xl"
-      >
+      <motion.h1 variants={fadeUp} {...inView} className="my-20 text-center text-4xl">
         Technologies
       </motion.h1>
-      <motion.div 
-        whileInView={{ opacity: 1, x: 0 }}
-        initial={{ opacity: 0, x: -100 }}
-        transition={{ duration: 1.5 }}
-        className="flex flex-wrap items-center justify-center gap-4"
+      <motion.div
+        variants={stagger(0.06)}
+        {...inView}
+        className="mx-auto flex max-w-4xl flex-wrap items-center justify-center gap-2 sm:gap-4"
       >
-        <motion.div
-          variants={iconvariants(2.5)}
-          initial="initial"
-          animate="animate"
-          className="rounded-2xl border-4 border-neutral-200 p-4"
-        >
-          <RiReactjsLine className="text-7xl text-cyan-400" />
-        </motion.div>
-         <motion.div
-          variants={iconvariants(1)}
-          initial="initial"
-          animate="animate"
-          className="rounded-2xl border-4 border-neutral-200 p-4"
-        >
-          <SiTailwindcss className="text-7xl text-blue-400" />
-        </motion.div>
-                 <motion.div
-          variants={iconvariants(2)}
-          initial="initial"
-          animate="animate"
-          className="rounded-2xl border-4 border-neutral-200 p-4"
-        >
-          <AiOutlineDotNet className="text-7xl text-black-400" />
-        </motion.div>
-        <motion.div
-          variants={iconvariants(4)}
-          initial="initial"
-          animate="animate"
-          className="rounded-2xl border-4 border-neutral-200 p-4"
-        >
-          <TbBrandNextjs className="text-7xl " />
-        </motion.div>
-       
-     
-        <motion.div
-          variants={iconvariants(6)}
-          initial="initial"
-          animate="animate"
-          className="rounded-2xl border-4 border-neutral-200 p-4"
-        >
-          <FaNodeJs className="text-7xl text-green-500" />
-        </motion.div>
+        {TECHNOLOGIES.map(({ name, Icon, color }) => (
+          <motion.div
+            key={name}
+            variants={scaleIn}
+            whileHover={{ y: -6 }}
+            title={name}
+            style={{ "--brand": color }}
+            className="flex w-24 flex-col items-center gap-2 rounded-2xl border-4 border-neutral-800 p-3 transition-colors duration-300 hover:border-[var(--brand)] sm:w-28 sm:p-4"
+          >
+            <Icon className="text-4xl text-[var(--brand)] sm:text-5xl" aria-hidden="true" />
+            <span className="text-center text-xs text-neutral-400">{name}</span>
+          </motion.div>
+        ))}
       </motion.div>
-
-      
     </div>
   );
 };
