@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 const Experience = () => {
   return (
-    <div className="border-b border-neutral-100 pb-4">
+    <div className="border-b border-neutral-200 dark:border-neutral-100 pb-4">
       <motion.h2 variants={fadeUp} {...inView} className="my-20 text-center text-4xl">
         Experience
       </motion.h2>
@@ -21,7 +21,7 @@ const Experience = () => {
               {/* Desktop: date sits left of the rail, right-aligned so it hugs the dot */}
               <motion.p
                 variants={fadeUp}
-                className="hidden text-sm text-neutral-400 lg:block lg:w-1/4 lg:pr-8 lg:pt-0.5 lg:text-right"
+                className="hidden text-sm text-neutral-500 dark:text-neutral-400 lg:block lg:w-1/4 lg:pr-8 lg:pt-0.5 lg:text-right"
               >
                 {experience.year}
               </motion.p>
@@ -40,14 +40,14 @@ const Experience = () => {
                 />
 
                 {/* Mobile: date sits inside the entry, beside the dot */}
-                <motion.p variants={fadeUp} className="mb-1 text-sm text-neutral-400 lg:hidden">
+                <motion.p variants={fadeUp} className="mb-1 text-sm text-neutral-500 dark:text-neutral-400 lg:hidden">
                   {experience.year}
                 </motion.p>
-                <motion.h6 variants={fadeUp} className="mb-2 font-semibold">
+                <motion.h3 variants={fadeUp} className="mb-2 font-semibold">
                   {experience.role} -{" "}
-                  <span className="text-sm text-sky-800"> {experience.company}</span>
-                </motion.h6>
-                <motion.p variants={fadeUp} className="mb-4 text-neutral-300">
+                  <span className="text-sm text-sky-700 dark:text-sky-800"> {experience.company}</span>
+                </motion.h3>
+                <motion.p variants={fadeUp} className="mb-4 text-neutral-600 dark:text-neutral-300">
                   {experience.description}
                 </motion.p>
                 <motion.div variants={stagger(0.04)} className="flex flex-wrap gap-2">
@@ -55,7 +55,7 @@ const Experience = () => {
                     <motion.span
                       key={index}
                       variants={fadeUp}
-                      className="whitespace-nowrap rounded bg-neutral-100 bg-opacity-10 px-2 py-1 text-sm font-medium text-sky-600"
+                      className="whitespace-nowrap rounded bg-neutral-900/5 px-2 py-1 text-sm font-medium text-sky-700 dark:bg-neutral-100/10 dark:text-sky-600"
                     >
                       {tech}
                     </motion.span>

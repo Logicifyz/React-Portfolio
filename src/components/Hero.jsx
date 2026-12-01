@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 const Hero = () => {
   return (
-    <div className="border-b border-neutral-900 pb-4 lg:mb-35">
+    <div className="border-b border-neutral-200 dark:border-neutral-900 pb-4 lg:mb-35">
       <motion.div
         variants={stagger(0.2)}
         initial="hidden"
@@ -22,7 +22,7 @@ const Hero = () => {
             </motion.h1>
             <motion.span
               variants={fadeUp}
-              className="bg-gradient-to-r from-pink-300 via-slate-500 to-purple-500 bg-clip-text text-4xl tracking-tight text-transparent"
+              className="bg-gradient-to-r from-pink-500 via-slate-500 to-purple-600 dark:from-pink-300 dark:to-purple-500 bg-clip-text text-2xl tracking-tight text-transparent min-[375px]:text-3xl sm:text-4xl"
             >
               Software Engineer · AI
             </motion.span>
@@ -42,7 +42,7 @@ const Hero = () => {
               variants={scaleIn}
               className="pointer-events-none select-none object-cover aspect-square overflow-hidden rounded-xl"
               src={profilePic}
-              alt="ZhiYang"
+              alt="Portrait of Asher Wee"
             />
           </div>
         </div>

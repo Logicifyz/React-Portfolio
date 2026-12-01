@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 
 const About = () => {
   return (
-    <div className="border-b border-neutral-900 pb-4">
+    <div className="border-b border-neutral-200 dark:border-neutral-900 pb-4">
       <motion.h2 variants={fadeUp} {...inView} className="my-20 text-center text-4xl">
         About Me
       </motion.h2>
@@ -20,7 +20,9 @@ const About = () => {
               <img
                 className="w-full h-full object-cover pointer-events-none select-none"
                 src={aboutImg}
-                alt=""
+                alt="Asher Wee"
+                loading="lazy"
+                decoding="async"
               />
             </div>
           </motion.div>
