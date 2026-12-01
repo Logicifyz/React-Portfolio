@@ -1,4 +1,4 @@
-import aboutImg from "../assets/AboutPic2.jpg";
+import aboutImg from "../assets/AboutPic3.jpg";
 import { ABOUT_TEXT } from "../constants";
 import { fadeUp, inView, slideIn } from "../constants/motion";
 import { motion } from "framer-motion";
