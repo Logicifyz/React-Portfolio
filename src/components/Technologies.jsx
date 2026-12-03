@@ -49,10 +49,10 @@ const Technologies = () => {
             whileHover={{ y: -6 }}
             title={name}
             style={{ "--brand": color }}
-            className="flex w-24 flex-col items-center gap-2 rounded-2xl border-4 border-neutral-200 p-3 dark:border-neutral-800 transition-colors duration-300 hover:border-[var(--brand)] sm:w-28 sm:p-4"
+            className="flex aspect-square w-24 flex-col items-center justify-center gap-2 rounded-2xl border-4 border-neutral-200 px-1.5 py-3 transition-colors duration-300 hover:border-[var(--brand)] dark:border-neutral-800 sm:w-28 sm:px-2 sm:py-4"
           >
             <Icon className="text-4xl text-[var(--brand)] sm:text-5xl" aria-hidden="true" />
-            <span className="text-center text-xs text-neutral-500 dark:text-neutral-400">{name}</span>
+            <span className="whitespace-nowrap text-center text-[11px] text-neutral-500 dark:text-neutral-400 sm:text-xs">{name}</span>
           </motion.div>
         ))}
       </motion.div>
